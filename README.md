@@ -35,6 +35,9 @@ This is a console-based Bank Management System developed in Python using Object-
 - Exception Handling in Python
 - User Input Validation
 - Real-world Banking Simulation
+- ## 📷 Project Screenshot
+
+![Bank Management System](Screenshot%202026-06-08%20130506.png)
 
 ## 👩‍💻 Author
 Nelavai Usha
